@@ -7,7 +7,7 @@ export async function POST(req: Request) {
     const image = formData.get("file") as File;
     const url = await OctoConvert(image);
     const localUrl =
-      "https://cdn.irfanks.site/api/file/" +
+      "https://cdn.ipanks.site/api/file/" +
       url.toString().split("/")[url.toString().split("/").length - 1];
     console.log("Uploaded to:", localUrl);
     return NextResponse.json({ url: localUrl }, { status: 200 });
